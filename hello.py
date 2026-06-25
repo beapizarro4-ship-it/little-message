@@ -77,3 +77,4 @@ print(f"Quantity: {quantity}")
 
 # total cost
 print(totalCost)
+print("I'm a silly goose")
